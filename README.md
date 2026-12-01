@@ -29,3 +29,7 @@ no release yet.
 
 MIT plus one condition — see [LICENSE.md](LICENSE.md): any usable copy keeps a visible
 "A VRG app" credit linking to https://vrg.li. Every app repo carries the same licence.
+
+## Follow VRG
+
+New apps and updates are announced on the shared VRG channels: [Telegram](https://vrg.li/telegram) · [Bluesky](https://vrg.li/bluesky) · [Mastodon](https://vrg.li/mastodon).
